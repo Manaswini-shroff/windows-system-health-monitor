@@ -5,3 +5,10 @@ pywin32>=306;sys_platform=="win32"
 pytest>=7.0.0
 flake8>=6.0.0
 pytest-cov>=4.0.0
+
+# Cloud integration (optional - for Azure Data Explorer)
+# Install these to enable live ADX connectivity; the code
+# handles their absence gracefully via offline mode.
+# azure-kusto-data>=4.0.0
+# azure-kusto-ingest>=4.0.0
+# pandas>=1.5.0
